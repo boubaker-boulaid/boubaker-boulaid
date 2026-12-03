@@ -31,7 +31,7 @@ jobs:
         with:
           card: top-langs
           options: "username=boubaker-boulaid&layout=compact&hide_border=true&bg_color=00000000&title_color=E11D48&text_color=a3a3a3&langs_count=8"
-          path: profile/top-langs.svg
+          path: profile/top-langs-readme.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Pin FlowSync (dark)
@@ -72,4 +72,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
           git commit -m "Update README cards" || exit 0
+          git pull --rebase
           git push
