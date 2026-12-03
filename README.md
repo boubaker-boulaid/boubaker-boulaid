@@ -34,18 +34,18 @@ Full Stack Web Developer with a passion for turning ideas into real-world, high-
     <td align="center" width="50%">
       <a href="https://github.com/boubaker-boulaid/FlowSync">
         <picture>
-          <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=boubaker-boulaid&repo=FlowSync&border_color=30363D&theme=dracula&show_icons=true&icon_color=E11D48&title_color=E11D48&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: dark)" />
-          <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=boubaker-boulaid&repo=FlowSync&theme=buefy&border_color=D0D7DE&show_icons=true&title_color=B91C1C&icon_color=B91C1C&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=boubaker-boulaid&repo=FlowSync&theme=buefy&border_color=D0D7DE&show_icons=true&title_color=B91C1C&icon_color=B91C1C&border_radius=0&bg_color=00000000&hide_border=true" alt="FlowSync" />
+          <source srcset="profile/pin-FlowSync-dark.svg" media="(prefers-color-scheme: dark)" />
+          <source srcset="profile/pin-FlowSync-light.svg" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+          <img src="profile/pin-FlowSync-light.svg" alt="FlowSync" />
         </picture>
       </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/boubaker-boulaid/perfume-online-shop">
         <picture>
-          <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=boubaker-boulaid&repo=perfume-online-shop&border_color=30363D&theme=dracula&show_icons=true&icon_color=E11D48&title_color=E11D48&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: dark)" />
-          <source srcset="https://github-readme-stats.vercel.app/api/pin/?username=boubaker-boulaid&repo=perfume-online-shop&theme=buefy&border_color=D0D7DE&show_icons=true&title_color=B91C1C&icon_color=B91C1C&border_radius=0&bg_color=00000000&hide_border=true" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=boubaker-boulaid&repo=perfume-online-shop&theme=buefy&border_color=D0D7DE&show_icons=true&title_color=B91C1C&icon_color=B91C1C&border_radius=0&bg_color=00000000&hide_border=true" alt="Perfume Online Shop" />
+          <source srcset="profile/pin-perfume-online-shop-dark.svg" media="(prefers-color-scheme: dark)" />
+          <source srcset="profile/pin-perfume-online-shop-light.svg" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
+          <img src="profile/pin-perfume-online-shop-light.svg" alt="Perfume Online Shop" />
         </picture>
       </a>
     </td>
@@ -148,7 +148,7 @@ Full Stack Web Developer with a passion for turning ideas into real-world, high-
       <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/githubactions-dark.svg" width="48" height="48" alt="GitHub Actions" /></a>
     </td>
     <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/docker.svg" width="48" height="48" alt="Docker" /></a>
+      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/docker-dark.svg" width="48" height="48" alt="Docker" /></a>
     </td>
     <td align="center" width="98">
       <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/linux-dark.svg" width="48" height="48" alt="Linux" /></a>
@@ -220,10 +220,10 @@ Full Stack Web Developer with a passion for turning ideas into real-world, high-
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="#stats"><img src="https://github-readme-stats.vercel.app/api?username=boubaker-boulaid&rank_icon=github&show_icons=true&hide_border=true&bg_color=00000000&title_color=E11D48&icon_color=E11D48&text_color=a3a3a3&hide=issues,contribs" alt="Stats" /></a>
+      <a href="#stats"><img src="profile/stats.svg" alt="Stats" /></a>
     </td>
     <td align="center" width="50%">
-      <a href="#stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=boubaker-boulaid&layout=compact&hide_border=true&bg_color=00000000&title_color=E11D48&text_color=a3a3a3&langs_count=8" alt="Top Langs" /></a>
+      <a href="#stats"><img src="profile/top-langs.svg" alt="Top Langs" /></a>
     </td>
   </tr>
   <tr>
