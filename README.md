@@ -223,7 +223,7 @@ Full Stack Web Developer with a passion for turning ideas into real-world, high-
       <a href="#stats"><img src="profile/stats.svg" alt="Stats" /></a>
     </td>
     <td align="center" width="50%">
-      <a href="#stats"><img src="profile/top-langs.svg" alt="Top Langs" /></a>
+      <a href="#stats"><img src="profile/top-langs-readme.svg" alt="Top Langs" /></a>
     </td>
   </tr>
   <tr>
