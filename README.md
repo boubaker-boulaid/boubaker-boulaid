@@ -19,7 +19,7 @@
 </p>
 
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=boubaker-boulaid&theme=github-dark&mode=dark" alt="boubaker-boulaid's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=boubaker-boulaid&theme=nightowl&hide_border=true&cache_seconds=86400" alt="boubaker-boulaid's GitHub Streak" width="49%" />
@@ -27,9 +27,6 @@
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=boubaker-boulaid&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=boubaker-boulaid&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Boubaker Boulaid's GitHub Trophies" />
 </p>
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=boubaker-boulaid&theme=github-dark&mode=dark" alt="boubaker-boulaid's Activity Graph" />
