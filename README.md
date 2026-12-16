@@ -56,162 +56,23 @@ Full Stack Web Developer with a passion for turning ideas into real-world, high-
 
 > Tools, languages and other things that I like to work with.
 
-<h3 align="left">Languages</h3>
+> ## Languages
+<p align="center"><a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/php-dark.svg" alt="PHP" title="PHP" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/typescript.svg" alt="TypeScript" title="TypeScript" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/python-dark.svg" alt="Python" title="Python" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/html.svg" alt="HTML5" title="HTML5" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/css.svg" alt="CSS3" title="CSS3" width="48" height="48" style="margin: 4px;" /></a></p>
 
-<table>
-  <tr>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/php-dark.svg" width="48" height="48" alt="PHP" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/javascript.svg" width="48" height="48" alt="JavaScript" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/typescript.svg" width="48" height="48" alt="TypeScript" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/python-dark.svg" width="48" height="48" alt="Python" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/html.svg" width="48" height="48" alt="HTML5" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/css.svg" width="48" height="48" alt="CSS3" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="98">PHP</td>
-    <td align="center" width="98">JavaScript</td>
-    <td align="center" width="98">TypeScript</td>
-    <td align="center" width="98">Python</td>
-    <td align="center" width="98">HTML5</td>
-    <td align="center" width="98">CSS3</td>
-  </tr>
-</table>
+> ## Frameworks & Libraries
+<p align="center"><a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/laravel-dark.svg" alt="Laravel" title="Laravel" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/livewire-dark.svg" alt="Livewire" title="Livewire" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/react-dark.svg" alt="React" title="React" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/nodejs-dark.svg" alt="Node.js" title="Node.js" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/expressjs-dark.svg" alt="Express" title="Express" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/tailwindcss-dark.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/vite-dark.svg" alt="Vite" title="Vite" width="48" height="48" style="margin: 4px;" /></a></p>
 
-<h3 align="left">Frameworks & Libraries</h3>
+> ## Tools & Platforms
+<p align="center"><a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/git-dark.svg" alt="Git" title="Git" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/github-dark.svg" alt="GitHub" title="GitHub" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/githubactions-dark.svg" alt="GitHub Actions" title="GitHub Actions" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/docker-dark.svg" alt="Docker" title="Docker" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/linux-dark.svg" alt="Linux" title="Linux" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/vercel-dark.svg" alt="Vercel" title="Vercel" width="48" height="48" style="margin: 4px;" /></a></p>
 
-<table>
-  <tr>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/laravel-dark.svg" width="48" height="48" alt="Laravel" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/livewire-dark.svg" width="48" height="48" alt="Livewire" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/react-dark.svg" width="48" height="48" alt="React" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/nodejs-dark.svg" width="48" height="48" alt="Node.js" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="98">Laravel</td>
-    <td align="center" width="98">Livewire</td>
-    <td align="center" width="98">React</td>
-    <td align="center" width="98">Node.js</td>
-  </tr>
-  <tr>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/expressjs-dark.svg" width="48" height="48" alt="Express" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/tailwindcss-dark.svg" width="48" height="48" alt="Tailwind CSS" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/bootstrap.svg" width="48" height="48" alt="Bootstrap" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/vite-dark.svg" width="48" height="48" alt="Vite" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="98">Express</td>
-    <td align="center" width="98">Tailwind<br>CSS</td>
-    <td align="center" width="98">Bootstrap</td>
-    <td align="center" width="98">Vite</td>
-  </tr>
-</table>
+> ## AI Assistants
+<p align="center"><a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/claude-dark.svg" alt="Claude" title="Claude" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/gemini-dark.svg" alt="Gemini" title="Gemini" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/chatgpt-dark.svg" alt="ChatGPT" title="ChatGPT" width="48" height="48" style="margin: 4px;" /></a></p>
 
-<h3 align="left">Tools & Platforms</h3>
+> ## Databases
+<p align="center"><a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/mysql-dark.svg" alt="MySQL" title="MySQL" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/sqlite.svg" alt="SQLite" title="SQLite" width="48" height="48" style="margin: 4px;" /></a> <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/mongodb.svg" alt="MongoDB" title="MongoDB" width="48" height="48" style="margin: 4px;" /></a></p>
 
-<table>
-  <tr>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/git-dark.svg" width="48" height="48" alt="Git" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/github-dark.svg" width="48" height="48" alt="GitHub" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/githubactions-dark.svg" width="48" height="48" alt="GitHub Actions" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/docker-dark.svg" width="48" height="48" alt="Docker" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/linux-dark.svg" width="48" height="48" alt="Linux" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/vercel-dark.svg" width="48" height="48" alt="Vercel" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="98">Git</td>
-    <td align="center" width="98">GitHub</td>
-    <td align="center" width="98">GitHub<br>Actions</td>
-    <td align="center" width="98">Docker</td>
-    <td align="center" width="98">Linux</td>
-    <td align="center" width="98">Vercel</td>
-  </tr>
-</table>
-
-<h3 align="left">AI Assistants</h3>
-
-<table>
-  <tr>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/claude-dark.svg" width="48" height="48" alt="Claude" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/gemini-dark.svg" width="48" height="48" alt="Gemini" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/chatgpt-dark.svg" width="48" height="48" alt="ChatGPT" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="98">Claude</td>
-    <td align="center" width="98">Gemini</td>
-    <td align="center" width="98">ChatGPT</td>
-  </tr>
-</table>
-
-<h3 align="left">Databases</h3>
-
-<table>
-  <tr>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/mysql-dark.svg" width="48" height="48" alt="MySQL" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/sqlite.svg" width="48" height="48" alt="SQLite" /></a>
-    </td>
-    <td align="center" width="98">
-      <a href="#tech"><img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/refs/heads/main/assets/mongodb.svg" width="48" height="48" alt="MongoDB" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="98">MySQL</td>
-    <td align="center" width="98">SQLite</td>
-    <td align="center" width="98">MongoDB</td>
-  </tr>
-</table>
-
-<h3 align="left">Testing & Security</h3>
-
-![Pest](https://img.shields.io/badge/Pest-1a1a1a?style=for-the-badge&logo=php&logoColor=E11D48) ![PHPUnit](https://img.shields.io/badge/PHPUnit-1a1a1a?style=for-the-badge&logo=php&logoColor=E11D48) ![Sanctum](https://img.shields.io/badge/Laravel_Sanctum-1a1a1a?style=for-the-badge&logo=laravel&logoColor=E11D48) ![RBAC](https://img.shields.io/badge/RBAC-1a1a1a?style=for-the-badge&logo=letsencrypt&logoColor=E11D48) ![Rate Limiting](https://img.shields.io/badge/Rate_Limiting-1a1a1a?style=for-the-badge&logo=cloudflare&logoColor=E11D48) ![CSRF](https://img.shields.io/badge/CSRF_Protection-1a1a1a?style=for-the-badge&logo=springsecurity&logoColor=E11D48)
+> ## Testing & Security
+<p align="center"><img src="https://img.shields.io/badge/Pest-1a1a1a?style=for-the-badge&logo=php&logoColor=E11D48" alt="Pest" /> <img src="https://img.shields.io/badge/PHPUnit-1a1a1a?style=for-the-badge&logo=php&logoColor=E11D48" alt="PHPUnit" /> <img src="https://img.shields.io/badge/Laravel_Sanctum-1a1a1a?style=for-the-badge&logo=laravel&logoColor=E11D48" alt="Sanctum" /> <img src="https://img.shields.io/badge/RBAC-1a1a1a?style=for-the-badge&logo=letsencrypt&logoColor=E11D48" alt="RBAC" /> <img src="https://img.shields.io/badge/Rate_Limiting-1a1a1a?style=for-the-badge&logo=cloudflare&logoColor=E11D48" alt="Rate Limiting" /> <img src="https://img.shields.io/badge/CSRF_Protection-1a1a1a?style=for-the-badge&logo=springsecurity&logoColor=E11D48" alt="CSRF" /></p>
 
 <h2 align="left" id="stats">Activities & Stats</h2>
 
